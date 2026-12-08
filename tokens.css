@@ -1,0 +1,68 @@
+:root {
+  color-scheme: light;
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 128px;
+
+  --text-xs: 0.875rem;
+  --text-sm: 0.9375rem;
+  --text-md: 1rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.5rem;
+  --text-2xl: 1.875rem;
+  --text-display: clamp(2.35rem, 4.2vw + 0.8rem, 3.6rem);
+  --text-section: clamp(1.5rem, 1.8vw + 0.9rem, 2.125rem);
+  --text-title: clamp(1.125rem, 0.5vw + 0.95rem, 1.375rem);
+  --text-lead: clamp(1.0625rem, 0.35vw + 0.95rem, 1.25rem);
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --dur-micro: 120ms;
+  --dur-short: 200ms;
+
+  --container: 1120px;
+  --gutter: 48px;
+  --gap-columns: 48px;
+
+  --z-base: 1;
+  --z-raised: 10;
+  --z-sticky-nav: 300;
+  --z-modal: 400;
+  --z-toast: 500;
+
+  /* 흰 종이 + 무채 검정 + 더불어민주당 공식 로고 색(#102484) 1종 */
+  --color-paper: oklch(99.6% 0 0);
+  --color-paper-2: oklch(97.2% 0.002 260);
+  --color-paper-3: oklch(94.2% 0.004 260);
+  --color-ink: oklch(16% 0 0);
+  --color-ink-2: oklch(30% 0 0);
+  --color-muted: oklch(46% 0 0);
+  --color-rule: oklch(88% 0.004 260);
+  --color-rule-2: oklch(93% 0.003 260);
+
+  --color-accent: #102484;
+  --color-accent-hover: #0B1A63;
+  --color-accent-ink: oklch(99.2% 0.004 266);
+  --color-accent-soft: #EEF1FB;
+  --color-accent-soft-ink: #102484;
+  --color-focus: #102484;
+  --color-backdrop: oklch(14% 0 0 / 0.72);
+
+  --font-display: "Pretendard Variable", "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+  --font-body: var(--font-display);
+
+  --radius-control: 10px;
+  --radius-card: 12px;
+  --radius-pill: 999px;
+  --rule-hair: 1px;
+  --shadow-modal: 0 24px 60px oklch(14% 0 0 / 0.28);
+
+  --tracking-display: -0.03em;
+  --display-weight: 700;
+}
